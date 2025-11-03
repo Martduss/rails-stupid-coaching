@@ -1,0 +1,20 @@
+
+
+<div class="container mt-5">
+  <div class="d-flex flex-column">
+
+    <h1 class="mb-5">Stupid Coaching</h1>
+    <%# insérer la question de l'utilisateur %>
+    <div class="col-6 border-start border-4 mb-5 ps-3">
+      <%= @question %>
+      <p class="mt-3"><i>-You</i></p>
+    </div>
+    <div class="col-6 border-start border-4 ps-3 mb-5 alert alert-warning border-0">
+      <%# insérer la réponse du coach %>
+      <%= @answer %>
+      <p class="mt-3"><i>-Your coach</i></p>
+    </div>
+    <%# lien vers ask %>
+    <%= link_to "Pose une autre question", ask_path %>
+  </div>
+</div>
